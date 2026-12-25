@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/auth_service
+    username: ${DB_USERNAME:auth_app}
+    password: ${DB_PASSWORD}
+
+jwt:
+  cookie-secure: false
