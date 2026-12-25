@@ -1,0 +1,4 @@
+# Local gateway profile. Shared Eureka and JWT values come from
+# application.yml and application-dev.yml.
+server:
+  port: 8090
