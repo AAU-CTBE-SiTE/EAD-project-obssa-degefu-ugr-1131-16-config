@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/restaurant_management
+    username: ${DB_USERNAME:restaurant_app}
+    password: ${DB_PASSWORD}
