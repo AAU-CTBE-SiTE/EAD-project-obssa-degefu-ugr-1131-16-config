@@ -1,0 +1,10 @@
+# Shared defaults for every Config Client.
+# Secrets stay in environment variables, not in this repository.
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration-minutes: ${JWT_EXPIRATION_MINUTES:120}
+
+eureka:
+  instance:
+    prefer-ip-address: true
