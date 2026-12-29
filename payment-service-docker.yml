@@ -7,3 +7,7 @@ spring:
 services:
   order:
     base-url: ${ORDER_SERVICE_URL:http://order-service:8084}
+
+payment:
+  simulated:
+    checkout-base-url: ${PAYMENT_CHECKOUT_BASE_URL:http://api-gateway:8090/simulated-checkout}
