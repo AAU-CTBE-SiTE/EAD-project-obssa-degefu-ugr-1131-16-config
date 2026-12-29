@@ -1,2 +1,5 @@
 server:
   port: 8084
+
+order:
+  delivery-fee: ${ORDER_DELIVERY_FEE:60.00}
