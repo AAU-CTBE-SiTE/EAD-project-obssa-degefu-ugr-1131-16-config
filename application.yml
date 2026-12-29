@@ -6,6 +6,9 @@ jwt:
   expiration-minutes: ${JWT_EXPIRATION_MINUTES:120}
   refresh-expiration-days: ${JWT_REFRESH_EXPIRATION_DAYS:7}
 
+internal:
+  service-secret: ${INTERNAL_SERVICE_SECRET}
+
 eureka:
   instance:
     prefer-ip-address: true
