@@ -3,3 +3,9 @@ spring:
     url: jdbc:postgresql://postgres:5432/order_service
     username: ${DB_USERNAME:order_app}
     password: ${DB_PASSWORD}
+
+services:
+  restaurant:
+    base-url: ${RESTAURANT_SERVICE_URL:http://restaurant-service:8081}
+  customer:
+    base-url: ${CUSTOMER_SERVICE_URL:http://customer-service:8083}
