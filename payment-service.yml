@@ -1,2 +1,5 @@
 server:
   port: 8085
+
+payment:
+  webhook-secret: ${PAYMENT_WEBHOOK_SECRET}
