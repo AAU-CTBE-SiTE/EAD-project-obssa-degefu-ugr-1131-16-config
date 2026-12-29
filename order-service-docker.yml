@@ -9,3 +9,5 @@ services:
     base-url: ${RESTAURANT_SERVICE_URL:http://restaurant-service:8081}
   customer:
     base-url: ${CUSTOMER_SERVICE_URL:http://customer-service:8083}
+  payment:
+    base-url: ${PAYMENT_SERVICE_URL:http://payment-service:8085}
