@@ -1,0 +1,10 @@
+spring:
+  ai:
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://ollama:11434}
+
+services:
+  restaurant:
+    base-url: ${RESTAURANT_SERVICE_URL:http://restaurant-service:8081}
+  order:
+    base-url: ${ORDER_SERVICE_URL:http://order-service:8084}
