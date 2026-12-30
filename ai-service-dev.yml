@@ -1,0 +1,5 @@
+services:
+  restaurant:
+    base-url: ${RESTAURANT_SERVICE_URL:http://localhost:8081}
+  order:
+    base-url: ${ORDER_SERVICE_URL:http://localhost:8084}
